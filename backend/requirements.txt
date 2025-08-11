@@ -1,0 +1,21 @@
+# Original requirements (keep your existing ones)
+torch>=2.1.0
+transformers>=4.35.0
+datasets
+librosa
+soundfile
+mutagen
+lightning>=2.0.0
+tensorboard
+accelerate
+peft
+bitsandbytes
+cloudinary
+pydantic
+fastapi
+requests
+cloudinary
+
+# New Hindi-specific requirements  
+indic-transliteration
+# devanagari-toolkit
